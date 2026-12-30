@@ -8,7 +8,8 @@
 
 ## ابدأ من هنا
 1. `01-Game-Design/MASTER_GDD.md` – الرؤية ونطاق اللعبة.
-2. `02-Game-Systems/GAME_SYSTEMS.md` – أنظمة اللعب والاقتصاد.
+2. `02-Game-Systems/GAME_SYSTEMS.md` – نظرة عامة على أنظمة اللعب.
+3. `02-Game-Systems/ECONOMY_SYSTEM_DESIGN.md` – التصميم التفصيلي المقترح للاقتصاد.
 3. `06-Architecture-and-Data/TECHNICAL_ARCHITECTURE.md` – المعمارية وبنية Godot.
 4. `09-Project-Management/DECISION_LOG.md` – القرارات المعتمدة حتى D-042.
 5. `09-Project-Management/ROADMAP.md` – مراحل التطوير.
