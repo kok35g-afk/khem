@@ -7,6 +7,7 @@
 **المحرك:** Godot 4.x
 
 ## ابدأ من هنا
+1. `PROJECT_MASTER.md` – ملخص تأسيسي سريع للمشروع.
 1. `01-Game-Design/MASTER_GDD.md` – الرؤية ونطاق اللعبة.
 2. `02-Game-Systems/GAME_SYSTEMS.md` – نظرة عامة على أنظمة اللعب.
 3. `02-Game-Systems/ECONOMY_SYSTEM_DESIGN.md` – التصميم التفصيلي المقترح للاقتصاد.
