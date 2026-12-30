@@ -10,10 +10,11 @@ Original 3D isometric city-building and strategy game inspired by ancient Egypt,
 1. [Project documentation index](PROJECT_KHEM/README.md)
 2. [Master Game Design Document](PROJECT_KHEM/01-Game-Design/MASTER_GDD.md)
 3. [Game Systems](PROJECT_KHEM/02-Game-Systems/GAME_SYSTEMS.md)
-4. [Technical Architecture](PROJECT_KHEM/06-Architecture-and-Data/TECHNICAL_ARCHITECTURE.md)
-5. [Decision Log – D-001 to D-042](PROJECT_KHEM/09-Project-Management/DECISION_LOG.md)
-6. [Development Roadmap](PROJECT_KHEM/09-Project-Management/ROADMAP.md)
-7. [GAME setup guide](GAME/README.md)
+4. [Detailed Economy System Design](PROJECT_KHEM/02-Game-Systems/ECONOMY_SYSTEM_DESIGN.md)
+5. [Technical Architecture](PROJECT_KHEM/06-Architecture-and-Data/TECHNICAL_ARCHITECTURE.md)
+6. [Decision Log – D-001 to D-042](PROJECT_KHEM/09-Project-Management/DECISION_LOG.md)
+7. [Development Roadmap](PROJECT_KHEM/09-Project-Management/ROADMAP.md)
+8. [GAME setup guide](GAME/README.md)
 
 ## Project status
 Documentation baseline: v0.2.0 (2026-12-30).  
