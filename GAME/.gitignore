@@ -1,0 +1,25 @@
+# Godot generated cache and editor data
+.godot/
+
+# Imported assets cache
+.import/
+
+# Temporary exports and build output
+/export.cfg
+/export_presets.cfg
+/build/
+/dist/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE and editor metadata
+.vscode/
+.idea/
+
+# OS temporary files
+desktop.ini
