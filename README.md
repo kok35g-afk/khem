@@ -7,6 +7,7 @@ Original 3D isometric city-building and strategy game inspired by ancient Egypt,
 - `GAME/` – Godot project, scripts, scenes, data, assets, and tests.
 
 ## Start here
+1. [Project Master Overview](PROJECT_KHEM/PROJECT_MASTER.md)
 1. [Project documentation index](PROJECT_KHEM/README.md)
 2. [Master Game Design Document](PROJECT_KHEM/01-Game-Design/MASTER_GDD.md)
 3. [Game Systems](PROJECT_KHEM/02-Game-Systems/GAME_SYSTEMS.md)
